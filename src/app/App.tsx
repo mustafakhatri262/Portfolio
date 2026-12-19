@@ -8,7 +8,7 @@ import profilePhoto from "../../neww.png";
 const NAV_ITEMS = ["Work", "About", "Skills", "Leadership", "Contact"];
 
 const NAME = "Muhammad Mustafa";
-const TITLE = "Software Engineer | AI/ML Engineer | Web Developer";
+const TITLE = "Software Engineer | Full Stack Developer";
 const EMAIL = "work.mustafa262@gmail.com";
 const PHONE = "+92 316 3990033";
 const LOCATION = "Karachi, Pakistan";
@@ -19,27 +19,27 @@ const RESUME = "/Muhammad_Mustafa_Full_Stack_Developer.pdf";
 const PROJECTS = [
   {
     id: 1,
-    title: "Algo Rank",
-    category: "Competitive Programming Platform",
-    year: "2025",
+    title: "MEC Monitoring App",
+    category: "Government Monitoring Application",
+    year: "2026",
     description:
-      "A real-time coding competition platform with dynamic leaderboards, live scoring, JWT authentication, and concurrent session management.",
+      "A multi-user monitoring application for tracking government schemes and projects across the province, built during my internship at the IT Sector, Sindh Secretariat.",
     image:
-      "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800&h=600&fit=crop&auto=format",
-    tags: ["React.js", "Node.js", "Express.js", "PostgreSQL"],
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop&auto=format",
+    tags: ["React Native", "Node.js", "Express.js", "PostgreSQL"],
     accent: "#C8FF00",
     index: "01",
   },
   {
     id: 2,
-    title: "Karachi Market Intelligent Path Finder",
-    category: "AI Navigation System",
+    title: "Algo Rank",
+    category: "Competitive Programming Platform",
     year: "2025",
     description:
-      "An AI-based navigation system using A* and Uniform Cost Search on real geographical data, with live map API integration through Streamlit.",
+      "A real-time coding competition platform with dynamic leaderboards and a problem submission workflow, featuring secure authentication, REST APIs, and concurrent user session handling.",
     image:
-      "https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&h=600&fit=crop&auto=format",
-    tags: ["Python", "Streamlit", "A* Search", "UCS"],
+      "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800&h=600&fit=crop&auto=format",
+    tags: ["React.js", "Node.js", "Express.js", "PostgreSQL"],
     accent: "#FF6B35",
     index: "02",
   },
@@ -49,25 +49,51 @@ const PROJECTS = [
     category: "Full-Stack Booking Platform",
     year: "2024",
     description:
-      "A flight booking experience with real-time seat availability, search filters, payment flow, and a normalized Oracle SQL backend.",
+      "A flight booking platform with a React.js frontend and Node.js/Express.js backend services, integrating payment processing and a real-time seat availability system backed by Oracle SQL.",
     image:
       "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&h=600&fit=crop&auto=format",
     tags: ["React.js", "Node.js", "Express.js", "Oracle SQL"],
     accent: "#A78BFA",
     index: "03",
   },
+  {
+    id: 4,
+    title: "Bank Management System",
+    category: "Object-Oriented Banking System",
+    year: "Academic",
+    description:
+      "A banking system covering account management, fund transfers, and loan processing, applying OOP principles and design patterns.",
+    image:
+      "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&h=600&fit=crop&auto=format",
+    tags: ["C++", "OOP", "Data Structures", "Design Patterns"],
+    accent: "#38BDF8",
+    index: "04",
+  },
+  {
+    id: 5,
+    title: "Cipher Requests Encryption and Decryption",
+    category: "Multithreaded Systems Project",
+    year: "Academic",
+    description:
+      "A multithreaded cipher encryption and decryption system that uses queues to efficiently process multiple user requests.",
+    image:
+      "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&h=600&fit=crop&auto=format",
+    tags: ["C", "Operating Systems", "Multithreading", "Queues"],
+    accent: "#F472B6",
+    index: "05",
+  },
 ];
 
 const SKILLS = [
-  { name: "React.js / TypeScript", level: 95 },
-  { name: "Node.js / Express.js", level: 90 },
-  { name: "Python / Machine Learning", level: 88 },
-  { name: "PostgreSQL / MongoDB", level: 84 },
-  { name: "REST APIs / Streamlit", level: 80 },
-  { name: "C / C++ / Data Structures", level: 86 },
+  { name: "React.js / JavaScript", level: 92 },
+  { name: "Node.js / Express.js / REST APIs", level: 90 },
+  { name: "PostgreSQL / MongoDB / Oracle SQL", level: 86 },
+  { name: "C / C++ / Python", level: 88 },
+  { name: "OOP / Design Patterns", level: 84 },
+  { name: "Data Structures / Operating Systems", level: 82 },
 ];
 
-const TOOLS = ["Git", "GitHub", "VS Code", "Figma", "Linear", "Notion", "Agile", "Scikit-learn"];
+const TOOLS = ["Git", "GitHub", "React Native", "JavaScript", "SQL", "HTML", "Design Patterns", "Operating Systems"];
 
 const HIGHLIGHTS = [
   { num: "5", label: "Technical projects" },
@@ -78,7 +104,7 @@ const HIGHLIGHTS = [
 const CODE_LINES = [
   "const name = 'Muhammad Mustafa';",
   "const stack = ['React', 'TypeScript', 'Node'];",
-  "const focus = ['AI/ML', 'Web', 'APIs'];",
+  "const focus = ['Full Stack', 'Web', 'APIs'];",
   "function buildPortfolio() {",
   "  return 'code meets intelligence';",
   "}",
@@ -92,33 +118,32 @@ const LEADERSHIP_ITEMS = [
     title: "Co-Head, Extended Procom (Media Production)",
     meta: "FAST-NUCES | 2025 - 2026",
     description:
-      "Led a 10+ member team in multimedia content creation and supervised design, animation, and video production for a national-level event.",
+      "Led a 10+ member team producing multimedia content for Procom, Pakistan's largest computing event.",
   },
   {
     title: "Deputy Organizer, AI Competitions (Vibe Coding)",
     meta: "Procom | 2026",
     description:
-      "Organized AI-focused coding competitions for 200+ participants and managed logistics, problem design, judging criteria, and coordination.",
+      "Organized coding competitions with 200+ participants; managed logistics, problem design, and judging criteria.",
   },
   {
     title: "Coordinator, ACM Animation Team",
     meta: "ACM FAST Chapter | 2024 - 2025",
     description:
-      "Produced and edited 15+ promotional videos for university events, workshops, and campaigns under tight deadlines.",
+      "Produced 15+ promotional videos for university events and workshops under tight deadlines.",
   },
 ];
 
 const ACHIEVEMENTS = [
-  "Star Performer Award - ACM FAST Chapter (Technical Contribution & Leadership)",
-  "Shields Award - Procom FAST (Event Management & Team Coordination)",
-  "Star Performer Award - Procom FAST (Leadership & Technical Excellence)",
-  "Multiple Competition Certificates - Procom, DevDay, Coders Cup (2024-2026)",
+  "Star Performer Award - ACM FAST Chapter (Technical Contribution and Leadership)",
+  "Star Performer Award and Shields Award - Procom FAST (Leadership, Technical Excellence, Event Management)",
+  "Competition certificates from Procom, DevDay, and Coders Cup (2024 - 2026)",
 ];
 
 const RELEVANT_DETAILS = [
-  { label: "Education", value: "BS Computer Science, FAST-NUCES Karachi" },
-  { label: "Experience", value: "Teaching Assistant at FAST-NUCES" },
-  { label: "Languages", value: "English (Fluent), Urdu (Native)" },
+  { label: "Education", value: "BS Computer Science, FAST-NUCES Karachi (Aug 2023 - Jun 2027, In Progress)" },
+  { label: "Experience", value: "Software Developer Intern, IT Sector, Sindh Secretariat (Sept 2026 - Nov 2026)" },
+  { label: "Location", value: LOCATION },
   { label: "Email", value: EMAIL },
   { label: "Phone", value: PHONE },
 ];
@@ -407,7 +432,7 @@ function Hero() {
         <div className="mt-10 flex flex-col md:flex-row md:items-end md:justify-between gap-6">
           <Reveal delay={1.1} className="max-w-sm">
             <p className="font-['Outfit'] text-base text-muted-foreground leading-relaxed">
-              I build digital experiences where software engineering, AI/ML, and full-stack development intersect. Currently focused on scalable, real-world products.
+              I build full-stack web and mobile applications with React.js, Node.js, Express.js, and PostgreSQL. Currently focused on scalable, real-world products.
             </p>
           </Reveal>
 
@@ -484,7 +509,7 @@ function About() {
             transition={{ delay: 0.4, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
             className="absolute -bottom-6 -right-6 bg-accent text-[#080808] p-6"
           >
-            <span className="block font-['Unbounded'] text-4xl font-black">5+</span>
+            <span className="block font-['Unbounded'] text-4xl font-black">5</span>
               <span className="block font-['Outfit'] text-xs font-semibold tracking-wide mt-1">
               PROJECTS
             </span>
@@ -514,13 +539,13 @@ function About() {
 
           <Reveal delay={0.2} className="mt-6">
             <p className="font-['Outfit'] text-base text-muted-foreground leading-relaxed">
-              I'm a BS Computer Science student at FAST-NUCES, {LOCATION}, with a CGPA of 3.05/4.0. My focus is software engineering, artificial intelligence, machine learning, and full-stack web development.
+              I'm a final-year BS Computer Science student at FAST-NUCES, {LOCATION}, with hands-on experience building full-stack web applications and a Software Developer Internship at the IT Sector of the Sindh Secretariat.
             </p>
           </Reveal>
 
           <Reveal delay={0.3} className="mt-4">
             <p className="font-['Outfit'] text-base text-muted-foreground leading-relaxed">
-              I have practical experience building REST APIs, designing scalable applications, and applying data structures and algorithms. Leadership roles through ACM and Procom strengthened my collaboration and delivery skills. You can reach me at {PHONE}.
+              I'm proficient in REST API development, relational and NoSQL databases (PostgreSQL, MongoDB, Oracle SQL), and object-oriented programming in C++. Leadership roles through ACM and Procom strengthened my collaboration and delivery skills. You can reach me at {PHONE}.
             </p>
           </Reveal>
 
@@ -680,7 +705,7 @@ function Skills() {
             </div>
             <Reveal delay={0.2} className="mt-6">
               <p className="font-['Outfit'] text-base text-muted-foreground leading-relaxed max-w-xs">
-                My stack spans React, TypeScript, Python, Node.js, Express.js, PostgreSQL, MongoDB, and machine learning workflows.
+                My stack spans React.js, Node.js, Express.js, PostgreSQL, MongoDB, Oracle SQL, and C/C++ with a strong foundation in data structures, OOP, and operating systems.
               </p>
             </Reveal>
 
@@ -871,7 +896,7 @@ function Contact() {
 
         <Reveal delay={0.3} className="mt-8 max-w-md mx-auto">
           <p className="font-['Outfit'] text-base text-muted-foreground leading-relaxed">
-            Whether it's an internship, a product build, or an AI/ML project worth shipping — I'm always open to a serious conversation.
+            Whether it's an internship, an entry-level role, or a full-stack product worth shipping — I'm always open to a serious conversation.
           </p>
         </Reveal>
 
@@ -912,7 +937,7 @@ function Contact() {
               transition={{ duration: 1.6, repeat: Infinity }}
             />
             <span className="font-['Geist_Mono'] text-xs text-muted-foreground tracking-widest uppercase">
-              Available for internships, freelance work, and collaborations
+              Open to Software Engineer and Full Stack Developer internships and entry-level roles
             </span>
           </div>
         </Reveal>
